@@ -1,0 +1,12 @@
+# تجاهل مجلدات وملفات البناء
+Debug/
+.project
+.cproject
+*.o
+*.elf
+*.hex
+*.map
+*.lss
+# تجاهل ملفات بيئات العمل المؤقتة
+*.pdsprj*
+Project Backups/
